@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="utf-8">
+    <title>{{ .Title }} - Sanity連携テスト</title>
+</head>
+<body>
+
+    <h1>Sanityから取得した記事一覧</h1>
+    
+    {{ $posts := (index .Site.Data.sanity.posts "result") }}
+
+    {{ if $posts }}
+        <ul>
+        {{ range $posts }}
+            <li>
+                <h2>{{ .title }}</h2>
+                <p>公開日: {{ .publishedAt | dateFormat "2006年1月2日" }}</p>
+                </li>
+        {{ end }}
+        </ul>
+    {{ else }}
+        <p>記事が見つかりませんでした。Sanity Studioで記事を公開していますか？</p>
+    {{ end }}
+
+</body>
+</html>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Posts on </title>
+    <link>//localhost:1313/posts/</link>
+    <description>Recent content in Posts on </description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <lastBuildDate>Fri, 28 Nov 2025 16:42:47 +0900</lastBuildDate>
+    <atom:link href="//localhost:1313/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>First Post</title>
+      <link>//localhost:1313/posts/first-post/</link>
+      <pubDate>Fri, 28 Nov 2025 16:42:47 +0900</pubDate>
+      <guid>//localhost:1313/posts/first-post/</guid>
+      <description>&lt;p&gt;+++&#xA;title = &amp;ldquo;はじめての投稿&amp;rdquo;&#xA;date = 2025-11-28T16:34:00+09:00&#xA;draft = false&#xA;+++&lt;/p&gt;&#xA;&lt;h2 id=&#34;ようこそ&#34;&gt;ようこそ！&lt;/h2&gt;&#xA;&lt;p&gt;これはGeminiと一緒に作ったブログの最初の記事です。&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Markdown&lt;/strong&gt;で簡単に記事が書けます。&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;リスト形式&lt;/li&gt;&#xA;&lt;li&gt;もちろん画像も挿入できます&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
+  </channel>
+</rss>

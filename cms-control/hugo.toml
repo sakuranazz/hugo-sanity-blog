@@ -1,0 +1,7 @@
+[params]
+  sanity_project_id = "【メモしたProject ID】"
+  sanity_dataset_name = "production"
+
+[params.sanity_api_key]
+  read = "【skISeFZAVDnLLAdMNqfMHRFysozQlk6bUhGPlFIXb3wfW0LnMUHIFwGfiYz94ZKyKCTxiYeC29eH5wu0WgRFGa6BOX4MQ0veSSscw4Hwa7U6lbtrpLLufdGCceZXjvSau7hkiJ8NBglkxi1cSX37ctQzaknaYcQ1FveBPVrGyHfLyIYe7X6f
+】"

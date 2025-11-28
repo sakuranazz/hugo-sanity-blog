@@ -1,0 +1,5 @@
+[[rest]]
+  url = "https://{{ .Site.Params.sanity_project_id }}.api.sanity.io/v1/data/query/{{ .Site.Params.sanity_dataset_name }}?query=*%5B_type%20%3D%3D%20%27post%27%5D%7Btitle%2Cslug%7Bcurrent%7D%2CpublishedAt%2Cbody%5D"
+  method = "get"
+  target = "posts"
+  headers = { Authorization = "Bearer {{ .Site.Params.sanity_api_key.read }}" }
