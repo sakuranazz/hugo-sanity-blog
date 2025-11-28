@@ -1,0 +1,9 @@
+[build]
+  publish = "public"
+  command = "hugo"
+
+[build.environment]
+  # 使用したいHugoのバージョンを指定
+  HUGO_VERSION = "0.120.1"
+  # SCSS/SASSなどの処理が必要な場合は、こちらも追加
+  HUGO_EXTENDED = "true"
